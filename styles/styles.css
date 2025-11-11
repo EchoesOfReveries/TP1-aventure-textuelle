@@ -1,0 +1,178 @@
+body {
+    background-color: black;
+    color: aliceblue;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6px;
+}
+
+.tourentree {
+    max-width: fit-content;
+    width: 100%;
+    height: auto;
+    display: block;
+    margin: 20px auto;
+    border-radius: 10px;
+}
+
+.container {
+    max-width: 800px;
+    margin: 60px auto;
+    padding: 20px 40px;
+    background:black;
+    border-radius: 10px;
+    box-shadow: 0 0 15px;
+}
+
+h1 {
+    text-align: center;
+}
+
+p {
+    text-align: center;
+}
+
+a.choice {
+    display: block;
+    margin: 15px auto;
+    padding: 12px 20px;
+    background:burlywood;
+    color:aliceblue;
+    font-weight: bold;
+    text-align: center;
+    border-radius: 8px;
+    width: fit-content;
+    transition: 0.5s;
+}
+
+a.choice:hover {
+    background:darkgoldenrod;
+    transform: scale(1.2);
+}
+
+.jardinpassage {
+    max-width: fit-content;
+    width: 100%;
+    height: auto;
+    display: block;
+    margin: 20px auto;
+    border-radius: 10px;
+}
+
+.montreagousset {
+    max-width: fit-content;
+    width: 100%;
+    height: auto;
+    display: block;
+    margin: 20px auto;
+    border-radius: 10px;
+}
+
+.puitsdutemps {
+    max-width: fit-content;
+    width: 100%;
+    height: auto;
+    display: block;
+    margin: 20px auto;
+    border-radius: 10px;
+}
+
+.interieurpuits {
+    max-width: fit-content;
+    width: 100%;
+    height: auto;
+    display: block;
+    margin: 20px auto;
+    border-radius: 10px;
+}
+
+.portailbloque {
+    max-width: fit-content;
+    width: 100%;
+    height: auto;
+    display: block;
+    margin: 20px auto;
+    border-radius: 10px;
+}
+
+.jardinrepos {
+    max-width: fit-content;
+    width: 100%;
+    height: auto;
+    display: block;
+    margin: 20px auto;
+    border-radius: 10px;
+}
+
+.finpensees {
+    max-width: fit-content;
+    width: 100%;
+    height: auto;
+    display: block;
+    margin: 20px auto;
+    border-radius: 10px;
+}
+
+.etangtemps {
+    max-width: fit-content;
+    width: 100%;
+    height: auto;
+    display: block;
+    margin: 20px auto;
+    border-radius: 10px;
+}
+
+.finnoyer {
+    max-width: fit-content;
+    width: 100%;
+    height: auto;
+    display: block;
+    margin: 20px auto;
+    border-radius: 10px;
+}
+
+.tourtemps {
+    max-width: fit-content;
+    width: 100%;
+    height: auto;
+    display: block;
+    margin: 20px auto;
+    border-radius: 10px;
+}
+
+.escaliers {
+    max-width: fit-content;
+    width: 100%;
+    height: auto;
+    display: block;
+    margin: 20px auto;
+    border-radius: 10px;
+}
+
+.chambretemps {
+    max-width: fit-content;
+    width: 100%;
+    height: auto;
+    display: block;
+    margin: 20px auto;
+    border-radius: 10px;
+}
+
+.horlogetemps {
+    max-width: fit-content;
+    width: 100%;
+    height: auto;
+    display: block;
+    margin: 20px auto;
+    border-radius: 10px;
+}
+
+.finmorale {
+    max-width: fit-content;
+    width: 100%;
+    height: auto;
+    display: block;
+    margin: 20px auto;
+    border-radius: 10px;
+}
